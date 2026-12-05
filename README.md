@@ -9,6 +9,7 @@ I am a **Deep-Tech Founder & Security Architect** focused on building next-gener
 - 🎥 **Content & Community:** Sharing insights at [Karprime Technology Academy](https://www.youtube.com/@karprimetechnology)
 - 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/tolgakaraofficial/)
 - 📫 **Connect with me:** [Medium](https://medium.com/@tolgakaraofficiall)
+- 📫 **Connect with me:** tlgkr66@gmail.com
 -->
   
 Licensed under BSL 1.1 (core) and AGPL-3.0 (archive) — see [github.com/tolgakaraofficial](https://github.com/tolgakaraofficial) for full terms.
