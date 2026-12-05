@@ -10,4 +10,5 @@ I am a **Deep-Tech Founder & Security Architect** focused on building next-gener
 - 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/tolgakaraofficial/)
 - 📫 **Connect with me:** [Medium](https://medium.com/@tolgakaraofficiall)
 -->
+  
 Licensed under BSL 1.1 (core) and AGPL-3.0 (archive) — see [github.com/tolgakaraofficial](https://github.com/tolgakaraofficial) for full terms.
