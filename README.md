@@ -6,7 +6,7 @@ I am a **Deep-Tech Founder & Security Architect** focused on building next-gener
 - 🔭 **Currently Architecting:** **DigiGuard & Cerebro Protocol** — A post-quantum resilient security infrastructure.
 - ⚙️ **Core Infrastructure:** Developing the modular **ALBIS Engine** architecture and **Ghost ID** privacy protocols.
 - 🛡️ **Research Focus:** Post-Quantum Cryptography (Shor's & Grover's resistance), Directed Acyclic Graph (DAG) topologies, and Zero-Knowledge Proofs (ZKP).
-- 🎥 **Content & Community:** Sharing insights at [Karprime Technology Academy](https://www.youtube.com/@karprimetechnology)
+- 🎥 **Content & Community:** Sharing insights at [Karprime Technology Academy](https://www.youtube.com/@karprimetechnologyacademy)
 - 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/tolgakaraofficial/)
 - 📫 **Connect with me:** [Medium](https://medium.com/@tolgakaraofficiall)
 - 📫 **Connect with me:** tlgkr66@gmail.com
